@@ -3,10 +3,11 @@
 # Coach Emilio 🐈‍⬛
 
 ### Building AI Systems, Automations & Modern Web Products
-
 <p>
-  <img src="https://github.com/user-attachments/assets/5b309069-0fa0-41be-8fa1-e79bf4c5ef2f" width="850" />
+<img width="850" alt="surstudiowebsite" src="https://github.com/user-attachments/assets/1e00e98b-0028-4e9b-a14f-95c1abb6be14" />
 </p>
+
+
 
 <a href="https://coachemilio.com">Portfolio</a> • 
 <a href="https://surstudio.framer.website">Sur Studio</a>
