@@ -28,27 +28,23 @@
 ## 🚀 Selected Work
 
 - **ProjectManager** → International gymnastics coaching program (3 coaches · hybrid learning)
-- **Sur Studio** → Design, development & automation studio
-- **Zarpazo.art** → Creative & digital presence platform
-- **Aerial Gymnastics** → Academy website (Abu Dhabi)
-- **Psicóloga Godoy** → SEO + client acquisition platform (Chile)
+- **Sur Studio** → Design, development & automation studio https://surstudio.framer.website/
+- **Zarpazo.art** → Creative & digital presence platform https://www.zarpazo.art/
+- **Aerial Gymnastics** → Academy website (Abu Dhabi) https://www.aerial-gymnastics.com/
+- **Psicóloga Godoy** → SEO + client acquisition platform (Chile) https://psicologagodoy.cl/
 
 ---
 
 ## ⚡ Focus
 
-- AI Systems & Automation
 - Business websites that generate leads
 - SaaS & internal tools
-- Modern web apps (Next.js ecosystem)
+- Modern web apps (Next.js - Java ecosystem)
 - Growth infrastructure & digital products
 
 ---
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=CoachEmilio&show_icons=true&hide_border=true&theme=transparent" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CoachEmilio&layout=compact&hide_border=true&theme=transparent" />
-
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=CoachEmilio&show_icons=true&theme=transparent" />
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CoachEmilio&layout=compact&langs_count=8&theme=transparent" />
+</p>
