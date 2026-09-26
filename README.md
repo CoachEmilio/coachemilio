@@ -17,13 +17,6 @@ Building modern web products, internal tools & AI automations.
 ## 🛠 Tech
 Java · Spring Boot · React · Next.js · TypeScript · Node.js · PostgreSQL · REST APIs
 
-</div>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=CoachEmilio&show_icons=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CoachEmilio&layout=compact&langs_count=8&theme=transparent" />
-</p>
-
 ---
 
 ## 🚀 Selected Work
