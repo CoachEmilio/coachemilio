@@ -5,7 +5,7 @@
 Building modern web products, internal tools & AI automations.
 
 <p>
-<img width="850" alt="surstudiowebsite" src="https://github.com/user-attachments/assets/1e00e98b-0028-4e9b-a14f-95c1abb6be14" />
+<img width="1419" height="757" alt="surstudio.dev landing" src="https://github.com/user-attachments/assets/fc1463ad-61fb-42dc-a80b-15a2941aa938" />
 </p>
 🌍 Santiago de Chile 🇨🇱 · Buenos Aires 🇦🇷 · Dubai 🇦🇪
 <br></br>
